@@ -70,7 +70,7 @@ gem "kaminari", "~> 1.2"
 
 gem "kaminari-bootstrap", "~> 3.0"
 
-gem "pagy", "~> 9.4"
+gem "pagy", "~> 43.0"
 
 gem "httparty", "~> 0.23.1"
 
