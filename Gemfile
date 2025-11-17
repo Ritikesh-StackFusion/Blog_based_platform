@@ -75,3 +75,5 @@ gem "pagy", "~> 9.4"
 gem "httparty", "~> 0.23.1"
 
 gem "dotenv-rails", "~> 3.1"
+
+gem 'aws-sdk-s3', require: false
